@@ -13,6 +13,7 @@
     "url": "https://github.com/CRSD-Lau/Personal-Site/issues"
   },
   "overrides": {
+    "cross-spawn@>=7.0.0 <7.1.0": "7.1.0",
     "@next/eslint-plugin-next": {
       "fast-glob": "$fast-glob"
     },
@@ -20,7 +21,7 @@
     "next": {
       "sharp": "0.35.5"
     },
-    "minimatch": "11.0.4"
+    "minimatch": "11.0.10"
   },
   "engines": {
     "node": "24.x"
@@ -50,11 +51,11 @@
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "16.4.6",
     "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "axe-core": "4.14.0",
-    "eslint": "^10.14.0",
+    "axe-core": "4.14.1",
+    "eslint": "^10.15.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "fast-glob": "file:vendor/next-eslint-glob",
     "globals": "^17.14.0",

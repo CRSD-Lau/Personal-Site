@@ -38,3 +38,7 @@ updates:
       - github-actions
     commit-message:
       prefix: "chore(actions)"
+    groups:
+      codeql:
+        patterns:
+          - "github/codeql-action/*"
