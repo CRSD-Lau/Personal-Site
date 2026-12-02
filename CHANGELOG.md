@@ -7,6 +7,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Security
+
+- Update the lint toolchain to patched `minimatch` and `cross-spawn` releases.
+- Keep the CodeQL workflow steps on one pinned release and group their Dependabot updates.
+
 ## [3.0.7] - 2026-09-09
 
 ### Improved
