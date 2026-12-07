@@ -9,8 +9,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Security
 
+- Patch cross-spawn to 7.1.1 for [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f).
+
 - Update the lint toolchain to patched `minimatch` and `cross-spawn` releases.
 - Keep the CodeQL workflow steps on one pinned release and group their Dependabot updates.
+
+### Maintenance
+
+- Update Next.js and its lint plugin together. Refresh Sharp, Node types, and ESLint globals.
 
 ## [3.0.7] - 2026-09-09
 
@@ -115,6 +121,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Security
 
+- Patch cross-spawn to 7.1.1 for [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f).
+
 - Updated the ESLint filesystem dependency to the patched `@humanfs/node` 0.16.8 release
   and its required support packages; the clean dependency audit reports no known vulnerabilities.
 
@@ -133,6 +141,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Added release validation for the split TypeScript compiler and API contract.
 
 ### Security
+
+- Patch cross-spawn to 7.1.1 for [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f).
 
 - Re-ran the clean dependency audit after the toolchain refresh with zero known vulnerabilities.
 
@@ -181,6 +191,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Security
 
+- Patch cross-spawn to 7.1.1 for [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f).
+
 - Updated the transitive `brace-expansion` dependency to `5.0.9`, resolving the high-severity
   denial-of-service advisory reported by `npm audit`.
 
@@ -222,6 +234,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   image.
 
 ### Security
+
+- Patch cross-spawn to 7.1.1 for [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f).
 
 - Pinned Next.js's transitive PostCSS dependency to `8.5.24` and verified a zero-vulnerability npm
   audit.
