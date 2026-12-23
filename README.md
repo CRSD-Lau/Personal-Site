@@ -28,7 +28,7 @@
   </p>
 </div>
 
-[![Current portfolio homepage with Neil's portrait, forest and pale lime colours, and the statement “Complex work. Clear direction.”](./docs/assets/portfolio-preview.png)](https://neilmitchell.ca)
+[![Current portfolio homepage with Neil's portrait, forest and emerald colours, and the statement “Complex work. Clear direction.”](./docs/assets/portfolio-preview.png)](https://neilmitchell.ca)
 
 ## About
 
@@ -42,7 +42,7 @@ The portfolio is personal and unofficial. It is not a TD Bank Group or TD Insura
 
 | Area      | Purpose                                                                           |
 | --------- | --------------------------------------------------------------------------------- |
-| Hero      | Photographic introduction, current role, experience and résumé access             |
+| Hero      | Portrait, current role, five career links and a shortcut to selected work         |
 | Career    | Featured current role and four native disclosures retaining the complete career   |
 | Approach  | Six stages from business objective through learning and improvement               |
 | Expertise | Delivery strengths, platform experience, and hands-on technical practice          |
@@ -157,7 +157,7 @@ separate source terms and provenance are recorded in [LICENSE.md](./LICENSE.md).
 ## Brand and sharing previews
 
 The website, sharing cards, and repository use the same photographic portrait, locally hosted
-Manrope, dark forest canvas, pale lime accents, and “Complex work. Clear direction.” positioning.
+Manrope, dark forest canvas and “Complex work. Clear direction.” positioning.
 The Works collection has its own card; individual case studies retain their reviewed project artwork.
 
 Website sharing metadata lives in `data/profile.ts` and the route metadata. The GitHub repository's

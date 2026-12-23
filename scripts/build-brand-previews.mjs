@@ -65,7 +65,9 @@ try {
       heading: [...document.querySelectorAll(".hero__statement > span:not(.sr-only)")].map(
         (line) => line.textContent,
       ),
-      role: document.querySelector(".hero__role").textContent,
+      role: [...document.querySelectorAll(".hero__eyebrow > span")]
+        .map((part) => part.textContent.trim())
+        .join(", "),
       domain: new URL(document.querySelector('link[rel="canonical"]').href).hostname,
       canvas: style.getPropertyValue("--hero-canvas").trim(),
       ink: style.getPropertyValue("--hero-ink").trim(),

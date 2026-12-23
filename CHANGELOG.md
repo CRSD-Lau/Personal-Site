@@ -7,6 +7,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [3.1.0] - 2026-12-23
+
+### Added
+
+- Link each year on the homepage timeline to the corresponding role, from claims to applied AI/ML.
+- Highlight the current section in the navigation and show reading progress on project pages.
+
+### Changed
+
+- Frame the original portrait with a thin emerald border that stays still with reduced motion.
+- Refresh section introductions, project layouts and the mobile menu. Keep full role descriptions
+  available in expandable entries.
+
 ### Security
 
 - Patch cross-spawn to 7.1.1 for [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f).
@@ -278,7 +291,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Percentage skill bars and unsupported performance claims.
 - Obsolete journey-role wording and stale six-year career references.
 
-[Unreleased]: https://github.com/CRSD-Lau/Personal-Site/compare/v3.0.2...HEAD
+[Unreleased]: https://github.com/CRSD-Lau/Personal-Site/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/CRSD-Lau/Personal-Site/compare/v3.0.7...v3.1.0
 [3.0.2]: https://github.com/CRSD-Lau/Personal-Site/compare/v3.0.1...v3.0.2
 [3.0.1]: https://github.com/CRSD-Lau/Personal-Site/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/CRSD-Lau/Personal-Site/compare/v2.2.2...v3.0.0
