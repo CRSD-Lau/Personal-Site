@@ -8,9 +8,9 @@ export default function Contact() {
       <div className="shell contact__frame">
         <div className="contact__layout">
           <div>
-            <p className="eyebrow">Good work starts with a conversation</p>
+            <p className="eyebrow">Contact</p>
             <h2 id="contact-title" className="contact__title">
-              Let’s connect<span>.</span>
+              Let’s <em>connect.</em>
             </h2>
           </div>
           <div className="contact__invitation">

@@ -12,12 +12,12 @@ export default function Approach() {
           <div>
             <p className="eyebrow">How I work</p>
             <h2 id="approach-title" className="section-title">
-              From complexity to clarity.
+              From a business goal to <em>release.</em>
             </h2>
           </div>
           <p className="section-description">
-            A clear objective. The right people. Decisions that move the work forward. This is how I
-            connect business intent with delivery readiness.
+            I start with the decision the work needs to support, then make sure each team knows what
+            it owns and what has to happen next.
           </p>
         </header>
         <div

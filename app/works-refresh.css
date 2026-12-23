@@ -10,11 +10,13 @@
 .project-card--featured {
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   border-color: var(--color-border);
-  box-shadow: 0 16px 60px rgb(8 30 23 / 5%);
+  background: var(--color-surface-raised);
+  box-shadow: 0 10px 40px rgb(8 30 23 / 4%);
 }
 
 .project-card--featured:hover {
-  transform: translateY(-3px);
+  transform: none;
+  border-color: var(--color-border-strong);
 }
 
 .project-card__visual {
@@ -39,7 +41,7 @@
 
 .project-card--featured .project-card__heading > p {
   margin-bottom: 0.8rem;
-  font-size: 0.63rem;
+  font-size: 0.74rem;
 }
 
 .project-card--featured .project-card__heading h3 {
@@ -73,7 +75,7 @@
 .project-card__evidence dt {
   max-width: 13ch;
   color: var(--color-ink-secondary);
-  font-size: 0.68rem;
+  font-size: 0.79rem;
   line-height: 1.4;
 }
 
@@ -90,7 +92,7 @@
 .project-card__snapshot {
   margin-top: 0.9rem;
   color: var(--color-ink-muted);
-  font-size: 0.66rem;
+  font-size: 0.76rem;
 }
 
 .project-card--featured ul {
@@ -101,29 +103,61 @@
 .project-card--featured li {
   padding: 0.4rem 0.55rem;
   border-radius: 4px;
-  font-size: 0.61rem;
+  font-size: 0.73rem;
 }
 
 .project-card--featured .project-card__link {
   min-height: 3.25rem;
   margin-top: 1.5rem;
-  padding-inline: 1rem;
-  border-color: var(--color-ink);
-  border-radius: var(--radius-small);
-  background: var(--color-ink);
-  color: var(--color-canvas);
+  padding-inline: 0;
+  align-self: flex-start;
+  border: none;
+  border-bottom: 1px solid;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.92rem;
+  color: var(--color-signal);
 }
 
-.project-card--featured .project-card__link:hover {
-  border-color: var(--color-signal);
-  background: var(--color-signal);
-  color: var(--color-inverse);
+.project-card--featured .project-card__link:is(:hover, :focus-visible) {
+  color: var(--color-ink);
+  background: transparent;
 }
-
-.dark .project-card--featured .project-card__link:hover {
-  color: var(--color-canvas);
+.project-card__link svg {
+  transition: transform 200ms var(--ease-out);
 }
-
+.project-card__link:hover svg {
+  transform: translateX(0.3rem);
+}
+.project-preview > a:focus-visible {
+  outline: 3px solid var(--hero-accent);
+  outline-offset: -5px;
+}
+.project-preview figcaption {
+  font-size: 0.66rem;
+  letter-spacing: 0.02em;
+}
+.works {
+  background: var(--color-canvas);
+}
+.works-hero,
+.case-study__hero {
+  background: radial-gradient(ellipse at 90% 0, #104635, transparent 65%), var(--hero-canvas);
+  --color-ink: var(--hero-ink);
+  --color-ink-muted: #afc9c1;
+  --color-ink-secondary: var(--hero-muted);
+  --color-signal: var(--hero-accent);
+  --color-border: #4c6e61;
+  --color-border-strong: #8aab9c;
+  --color-focus: var(--hero-accent);
+  color: var(--hero-ink);
+}
+.works-hero h1 span {
+  font:
+    italic 1.06em/1 Georgia,
+    "Times New Roman",
+    serif;
+}
 .works__collection-link {
   display: flex;
   align-items: center;
@@ -218,7 +252,7 @@
 .works-collection__label > span {
   color: var(--color-ink-muted);
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.76rem;
 }
 
 .case-study__hero {
@@ -266,7 +300,7 @@
   border-radius: 4px;
   color: var(--color-ink-secondary);
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.76rem;
 }
 
 .case-study__start {
@@ -309,7 +343,7 @@
   margin-right: auto;
   color: var(--color-ink-muted);
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.76rem;
 }
 
 .case-study__contents a {
@@ -487,7 +521,7 @@
   }
 
   .project-card--featured .project-card__link {
-    align-self: stretch;
+    align-self: flex-start;
   }
 
   .works__collection-link {

@@ -7,9 +7,9 @@ export default function Impact() {
       <div className="shell">
         <header className="section-intro section-intro--split">
           <div>
-            <p className="eyebrow">Work with measurable scope</p>
+            <p className="eyebrow">Impact</p>
             <h2 id="impact-title" className="section-title">
-              A track record that adds up.
+              The scope of my work.
             </h2>
           </div>
           <p className="section-description">

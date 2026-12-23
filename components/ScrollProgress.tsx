@@ -16,9 +16,16 @@ export default function ScrollProgress() {
       }
     };
 
+    const resize = new ResizeObserver(update);
+    resize.observe(document.body);
     update();
     window.addEventListener("scroll", update, { passive: true });
-    return () => window.removeEventListener("scroll", update);
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+      resize.disconnect();
+    };
   }, []);
 
   return (

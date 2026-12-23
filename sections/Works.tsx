@@ -10,14 +10,12 @@ export default function Works() {
           <div>
             <p className="eyebrow">Selected independent work</p>
             <h2 id="works-title" className="section-title">
-              The thinking.
-              <br />
-              The work to back it up.
+              What I build outside work.
             </h2>
           </div>
           <p className="section-description">
-            Outside my professional role, I build. These projects make my approach visible, from
-            technical decisions to release readiness and responsible delivery.
+            A closer look at the choices behind my independent projects, from the first technical
+            decision to testing and release.
           </p>
         </header>
 

@@ -5,18 +5,10 @@ export default function About() {
     <section id="about" className="section about" aria-labelledby="about-title">
       <div className="shell about__layout">
         <div className="about__identity">
-          <p className="eyebrow">The person behind the work</p>
+          <p className="eyebrow">About me</p>
           <h2 id="about-title" className="section-title">
-            A wider
-            <br />
-            perspective.
+            How I learned to lead <em>delivery.</em>
           </h2>
-        </div>
-        <div className="about__story">
-          <p className="about__lead">{profile.aboutLead}</p>
-          {profile.about.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
-          ))}
           <dl className="about__facts">
             {profile.facts.map((fact) => (
               <div key={fact.label}>
@@ -25,6 +17,12 @@ export default function About() {
               </div>
             ))}
           </dl>
+        </div>
+        <div className="about__story">
+          <p className="about__lead">{profile.aboutLead}</p>
+          {profile.about.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
       </div>
     </section>
