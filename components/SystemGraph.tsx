@@ -3,20 +3,7 @@ import { profile } from "@/data/profile";
 
 export default function SystemGraph() {
   return (
-    <figure className="portrait-scene" aria-labelledby="system-graph-caption">
-      <div className="portrait-scene__orbits" aria-hidden="true">
-        <svg viewBox="0 0 600 660" fill="none">
-          <ellipse cx="307" cy="331" rx="282" ry="218" transform="rotate(-40 307 331)" />
-          <ellipse cx="307" cy="331" rx="275" ry="236" transform="rotate(28 307 331)" />
-          <circle cx="307" cy="331" r="264" />
-          <path
-            className="portrait-scene__path"
-            d="M80 480 C-5 285 120 83 333 67 C505 59 604 237 550 401"
-          />
-          <circle className="portrait-scene__point" cx="80" cy="480" r="5" />
-          <circle className="portrait-scene__point" cx="550" cy="401" r="5" />
-        </svg>
-      </div>
+    <figure className="portrait-scene">
       <div className="portrait-scene__image">
         <ResponsiveImage
           base="/images/portrait"
@@ -24,22 +11,24 @@ export default function SystemGraph() {
           alt="Portrait of Neil Mitchell"
           width={960}
           height={1280}
-          sizes="(max-width: 560px) 280px, (max-width: 900px) 380px, 460px"
+          sizes="(max-width: 760px) min(64vw, 320px), min(35vw, 480px)"
           preload
         />
       </div>
-      <span className="portrait-scene__label portrait-scene__label--context">Business context</span>
-      <span className="portrait-scene__label portrait-scene__label--delivery">
-        Technical delivery
-      </span>
-      <figcaption id="system-graph-caption" className="portrait-scene__caption">
-        <span className="portrait-scene__monogram" aria-hidden="true">
-          nm<span>.</span>
-        </span>
-        <span>
-          <strong>{profile.name}</strong>
-          <small>People. Perspective. Progress.</small>
-        </span>
+      <figcaption>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          width="16"
+          height="16"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.5"
+        >
+          <path d="M17 8c0 5-7 10-7 10S3 13 3 8a7 7 0 1 1 14 0Z" />
+          <circle cx="10" cy="8" r="2.5" />
+        </svg>
+        {profile.location}
       </figcaption>
     </figure>
   );

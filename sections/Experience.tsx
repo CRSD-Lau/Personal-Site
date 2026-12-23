@@ -17,12 +17,12 @@ export default function Experience() {
           <div>
             <p className="eyebrow">Career progression</p>
             <h2 id="experience-title" className="section-title">
-              Five roles. One connected story.
+              From claims to applied AI/ML.
             </h2>
           </div>
           <p className="section-description">
-            From the first customer conversation to the work behind a production release. Each
-            chapter at TD informs how I lead today.
+            Five roles at TD, from the first customer conversation to coordinating the teams behind
+            a production release.
           </p>
         </header>
         <ol className="career-history">
@@ -76,11 +76,16 @@ function RoleDetails({ role }: { role: ExperienceRecord }) {
 
 function CurrentRole({ role }: { role: ExperienceRecord }) {
   return (
-    <article className="career-current" aria-labelledby={role.id + "-title"}>
+    <article
+      id={role.id}
+      tabIndex={-1}
+      className="career-current"
+      aria-labelledby={role.id + "-title"}
+    >
       <div className="career-current__context">
         <span className="career-current__badge">
           <span className="status-signal" aria-hidden="true" />
-          Current chapter
+          Current role
         </span>
         <div className="career-current__date">
           <span>{role.startDate.slice(0, 4)}</span>
@@ -93,7 +98,6 @@ function CurrentRole({ role }: { role: ExperienceRecord }) {
         </p>
       </div>
       <div className="career-current__body">
-        <p className="career-current__chapter">{role.chapter}</p>
         <h3 id={role.id + "-title"}>{role.title}</h3>
         {role.functionalArea && <p className="career-current__focus">{role.functionalArea}</p>}
         <Employer role={role} />
@@ -107,7 +111,7 @@ function CurrentRole({ role }: { role: ExperienceRecord }) {
 function PreviousRole({ role }: { role: ExperienceRecord }) {
   return (
     <details className="career-entry">
-      <summary className="career-entry__summary">
+      <summary id={role.id} className="career-entry__summary">
         <span className="career-entry__meta">
           <span className="career-entry__years">
             {role.startDate.slice(0, 4)} <span aria-hidden="true">/</span>{" "}
@@ -121,7 +125,7 @@ function PreviousRole({ role }: { role: ExperienceRecord }) {
           {role.functionalArea && (
             <span className="career-entry__focus">{role.functionalArea}</span>
           )}
-          <span className="career-entry__description">{role.summary}</span>
+          <span className="career-entry__description">{role.shortSummary}</span>
         </span>
         <span className="career-entry__toggle">
           <span className="career-entry__toggle-icon" aria-hidden="true">
@@ -135,6 +139,7 @@ function PreviousRole({ role }: { role: ExperienceRecord }) {
         <p className="career-entry__location">
           {role.location} · {role.employmentType}
         </p>
+        <p className="career-entry__description">{role.summary}</p>
         <RoleDetails role={role} />
       </div>
     </details>

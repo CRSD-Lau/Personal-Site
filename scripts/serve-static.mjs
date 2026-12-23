@@ -58,6 +58,21 @@ const server = createServer(async (request, response) => {
 
     const status = filePath ? 200 : 404;
     if (!filePath) filePath = resolve(root, "404.html");
+    // Match the slashless routes served by the production host.
+    if (
+      status === 200 &&
+      requestPath !== "/" &&
+      url.pathname.endsWith("/") &&
+      !url.pathname.startsWith("//")
+    ) {
+      response
+        .writeHead(308, {
+          Location: url.pathname.slice(0, -1) + url.search,
+          "Content-Type": "text/plain",
+        })
+        .end();
+      return;
+    }
     const body = await readFile(filePath);
     const contentType = contentTypes[extname(filePath)] ?? "application/octet-stream";
     const acceptsGzip = (request.headers["accept-encoding"] ?? "")

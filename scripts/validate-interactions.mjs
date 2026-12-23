@@ -14,7 +14,7 @@ function check(condition, message) {
 }
 try {
   for (const theme of ["light", "dark"]) {
-    for (const width of [320, 390, 768, 1440, 1920]) {
+    for (const width of [320, 390, 768, 1025, 1440, 1920]) {
       const context = await browser.newContext({
         viewport: { width, height: 960 },
         colorScheme: theme,
@@ -55,6 +55,12 @@ try {
         check(
           (await privacy.getAttribute("href")) === "/privacy",
           `${route}: privacy footer link missing`,
+        );
+        const desktopLinks = page.locator(".site-nav__links");
+        const compactMenu = page.locator(".menu-toggle");
+        check(
+          (await desktopLinks.isVisible()) !== (await compactMenu.isVisible()),
+          `${route}/${theme}/${width}: expected one available navigation menu`,
         );
         if (width === 320) {
           const menu = page.getByRole("button", { name: "Open navigation", exact: true });
@@ -132,6 +138,16 @@ try {
     await page.locator("main").evaluate((el) => el === document.activeElement),
     "Skip link must focus main content",
   );
+  const chapters = await page.locator(".chapters a").all();
+  check(chapters.length === 5, "Expected all five career chapters");
+  for (const chapter of chapters) {
+    const target = await chapter.getAttribute("href");
+    await chapter.click();
+    check(
+      await page.locator(target).evaluate((el) => el === document.activeElement),
+      `Career link must focus ${target}`,
+    );
+  }
   for (const disclosure of await page.locator("details").all()) {
     await disclosure.locator("summary").click();
     check((await disclosure.getAttribute("open")) !== null, "Career disclosure must open");

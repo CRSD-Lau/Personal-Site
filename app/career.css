@@ -1,5 +1,6 @@
 .career {
-  background: var(--color-canvas);
+  border-block: 1px solid var(--color-border);
+  background: var(--color-surface);
 }
 .career .section-title,
 .expertise-refresh .section-title,
@@ -14,9 +15,9 @@
   grid-template-columns: minmax(13rem, 0.34fr) minmax(0, 1fr);
   overflow: hidden;
   margin-bottom: 2.4rem;
-  border: 1px solid var(--color-border-strong);
-  border-radius: 1.5rem;
-  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  background: var(--color-surface-raised);
 }
 .career-current__context {
   position: relative;
@@ -24,10 +25,10 @@
   flex-direction: column;
   align-items: flex-start;
   padding: clamp(1.5rem, 3vw, 2.7rem);
-  border-right: 1px solid var(--color-border);
-  background:
-    radial-gradient(ellipse at 0% 100%, var(--color-signal-soft), transparent 75%),
-    var(--color-canvas-deep);
+  background: radial-gradient(ellipse at 0 100%, #115840, transparent 90%), var(--hero-canvas);
+  --color-signal: var(--hero-accent);
+  --color-signal-bright: var(--hero-accent);
+  --color-ink-secondary: var(--hero-muted);
 }
 .career-current__badge {
   display: inline-flex;
@@ -35,7 +36,7 @@
   gap: 0.65rem;
   color: var(--color-signal);
   font-family: var(--font-mono);
-  font-size: 0.67rem;
+  font-size: 0.91rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -65,19 +66,17 @@
 .career-current__body {
   padding: clamp(1.6rem, 3.5vw, 3.5rem);
 }
-.career-current__chapter,
 .career-entry__chapter {
   display: block;
   color: var(--color-signal);
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   line-height: 1.6;
   text-transform: uppercase;
 }
 .career-current__body h3 {
-  margin-top: 1rem;
   font-family: var(--font-display);
   font-size: clamp(2.1rem, 3.1vw, 3.35rem);
   font-weight: 550;
@@ -150,8 +149,45 @@
 .career-skills li {
   color: var(--color-signal);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.76rem;
   line-height: 1.7;
+}
+.career-current,
+.career-entry__summary {
+  scroll-margin-top: 1.75rem;
+}
+.career-entry__summary:target .career-entry__heading > strong {
+  color: var(--color-signal);
+}
+.career-history > li:not(.career-history__current) {
+  padding-left: clamp(1.4rem, 3vw, 3rem);
+  position: relative;
+}
+.career-history > li:not(.career-history__current)::before {
+  content: "";
+  position: absolute;
+  left: 0.35rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--color-border-strong);
+}
+.career-entry__summary::before {
+  position: absolute;
+  content: "";
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-top: 0.5rem;
+  left: 0;
+  border-radius: 50%;
+  border: 1px solid var(--color-signal);
+  background: var(--color-surface);
+  box-shadow: 0 0 0 0.35rem var(--color-surface);
+  transition: background 180ms ease;
+}
+.career-entry:is([open], :hover) .career-entry__summary::before,
+.career-entry__summary:target::before {
+  background: var(--color-signal);
 }
 .career-entry {
   border-top: 1px solid var(--color-border-strong);
@@ -164,6 +200,9 @@
   padding-block: clamp(2rem, 4vw, 3rem);
   list-style: none;
   cursor: pointer;
+}
+.career-entry__summary:focus-visible {
+  outline-offset: 0;
 }
 .career-entry__summary::-webkit-details-marker {
   display: none;
@@ -240,7 +279,7 @@
 .career-entry__toggle-label {
   color: var(--color-ink-muted);
   font-family: var(--font-mono);
-  font-size: 0.53rem;
+  font-size: 0.68rem;
   text-align: center;
   white-space: nowrap;
 }
@@ -260,7 +299,7 @@
   margin-left: calc(
     (100% - 4.5rem - clamp(1.5rem, 4vw, 4rem) * 2) * 0.3 / 1.3 + clamp(1.5rem, 4vw, 4rem)
   );
-  padding: 0 0 2.8rem;
+  padding: 1rem 0 2.8rem;
   padding-right: calc(4.5rem + clamp(1.5rem, 4vw, 4rem));
 }
 .career-entry__location {
@@ -285,12 +324,12 @@
   padding-top: 0.08rem;
   color: var(--color-signal);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
 }
 .expertise-row__level {
   color: var(--color-signal);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -322,7 +361,7 @@
   padding: 0.65rem 0 0.65rem 0.9rem;
   border-bottom: 1px solid var(--color-border);
   color: var(--color-ink-secondary);
-  font-size: 0.82rem;
+  font-size: 0.89rem;
   line-height: 1.6;
 }
 .expertise-row__list li::before {
@@ -336,9 +375,15 @@
   content: "";
 }
 .approach-refresh {
-  background:
-    radial-gradient(ellipse at 90% 0, var(--color-signal-soft), transparent 45%),
-    var(--color-canvas-deep);
+  --color-ink: var(--hero-ink);
+  --color-ink-secondary: var(--hero-muted);
+  --color-ink-muted: #adc8bb;
+  --color-border: #34544b;
+  --color-border-strong: #52776b;
+  --color-signal: var(--hero-accent);
+  --color-signal-soft: #164938;
+  --color-canvas-deep: var(--hero-canvas);
+  background: radial-gradient(ellipse at 92% 5%, #0e3e30, transparent 56%), var(--hero-canvas);
 }
 .approach-refresh .delivery-path {
   overflow: visible;
@@ -365,7 +410,7 @@
   gap: 1rem;
   color: var(--color-ink-muted);
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.73rem;
 }
 .delivery-path__legend > span > span {
   color: var(--color-signal);
@@ -436,7 +481,7 @@
 }
 .delivery-path .delivery-path__copy p {
   color: var(--color-ink-secondary);
-  font-size: 0.8rem;
+  font-size: 0.91rem;
   line-height: 1.8;
 }
 .working-notes {
@@ -469,7 +514,7 @@
 .working-notes__list li > span {
   color: var(--color-signal);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.76rem;
 }
 .working-notes__list h4 {
   font-size: 0.88rem;
@@ -478,7 +523,7 @@
 }
 .working-notes__list p {
   color: var(--color-ink-secondary);
-  font-size: 0.8rem;
+  font-size: 0.91rem;
   line-height: 1.75;
 }
 
@@ -549,6 +594,9 @@
     grid-column: 2;
     grid-row: 1 / 3;
   }
+  .career-entry__summary::before {
+    margin-top: 0.31rem;
+  }
   .career-entry__toggle-label {
     display: none;
   }
@@ -583,7 +631,7 @@
   }
   .career-current__date p,
   .career-current__location {
-    font-size: 0.7rem;
+    font-size: 0.77rem;
   }
   .career-current__body h3 {
     font-size: 2.1rem;
@@ -592,7 +640,7 @@
     font-size: 0.92rem;
   }
   .career-entry__description {
-    font-size: 0.83rem;
+    font-size: 0.9rem;
   }
   .expertise-row {
     gap: 1.1rem;
@@ -601,7 +649,7 @@
     grid-template-columns: 1fr;
   }
   .delivery-path__legend > span {
-    font-size: 0.5rem;
+    font-size: 0.67rem;
     gap: 0.5rem;
   }
   .delivery-path .delivery-path__stages {
@@ -655,6 +703,14 @@
   }
 }
 @media print {
+  .approach-refresh,
+  .career-current__context {
+    --color-ink: #17231c;
+    --color-ink-secondary: #344539;
+    --color-signal: #254e38;
+    --color-ink-muted: #475849;
+    --color-canvas-deep: #f4f5f0;
+  }
   .career-current,
   .career-current__context,
   .expertise-refresh,

@@ -12,7 +12,7 @@ export default function Skills() {
           <div>
             <p className="eyebrow">Expertise</p>
             <h2 id="expertise-title" className="section-title">
-              Leadership, with technical depth.
+              Leading across disciplines.
             </h2>
           </div>
           <p className="section-description">

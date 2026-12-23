@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ScrollProgress from "@/components/ScrollProgress";
 import Footer from "@/sections/Footer";
 import Navigation from "@/components/Navigation";
 import RouteScrollReset from "@/components/RouteScrollReset";
@@ -20,6 +21,7 @@ export default function WorksLayout({ children }: Readonly<{ children: React.Rea
       <a className="skip-link" href="#main-content">
         Skip to main content
       </a>
+      <ScrollProgress />
       <Navigation />
       {children}
       <Footer />
