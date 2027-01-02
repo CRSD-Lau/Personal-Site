@@ -21,7 +21,7 @@
     "next": {
       "sharp": "0.35.6"
     },
-    "minimatch": "11.0.10"
+    "minimatch": "11.0.33"
   },
   "engines": {
     "node": "24.x"
@@ -50,19 +50,19 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "16.5.3",
-    "@types/node": "^24.19.4",
-    "@types/react": "^19.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "axe-core": "4.14.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "fast-glob": "file:vendor/next-eslint-glob",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "playwright": "1.66.1",
     "prettier": "^3.10.3",
     "sharp": "0.35.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   }
 }
