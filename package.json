@@ -21,7 +21,7 @@
     "next": {
       "sharp": "0.35.6"
     },
-    "minimatch": "11.0.10"
+    "minimatch": "11.0.33"
   },
   "engines": {
     "node": "24.x"
